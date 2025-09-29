@@ -54,7 +54,6 @@ public class BenchmarkRunner {
                 break;
             case "nearly-sorted":
                 for (int i = 0; i < n; i++) a[i] = i;
-                // сделаем несколько случайных обменов (1% элементов)
                 int swaps = Math.max(1, n / 100);
                 for (int s = 0; s < swaps; s++) {
                     int i = rnd.nextInt(n), j = rnd.nextInt(n);
